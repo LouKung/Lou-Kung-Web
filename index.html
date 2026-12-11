@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>我的作品集</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="hero" id="home">
+    <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+    <!-- 請把 src 換成你自己的 logo,例如 images/logo.png -->
+    <!--img class="logo" alt="Logo" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Ccircle cx='150' cy='150' r='138' fill='none' stroke='white' stroke-width='6'/%3E%3Ccircle cx='150' cy='150' r='96' fill='none' stroke='white' stroke-width='2' stroke-dasharray='4 10'/%3E%3Ctext x='150' y='178' font-family='Georgia,serif' font-size='96' font-style='italic' text-anchor='middle' fill='white'%3ELOGO%3C/text%3E%3C/svg%3E"-->
+    <img class="logo" alt="Logo" src="images/logo_@2x.png">
+    <p class="hint">SCROLL</p>
+  </header>
+
+  <header class="topbar">
+    <button class="snd" id="snd" aria-pressed="false" aria-label="開啟背景音樂"><i></i><i></i><i></i><i></i><span>SOUND
+        OFF</span></button>
+  </header>
+  <nav class="dock" id="dock" aria-label="主選單">
+    <button class="burger" id="burger" aria-label="開啟選單"
+      aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="A" href="#about">關於作者 <span>About</span></a>
+    <a class="B" href="#service">專業項目 <span>Professional</span></a>
+    <a class="C" href="#works">精選作品 <span>Seleted Work</span></a>
+    <a class="D" href="#contact">與我聯繫 <span>Contact Me</span></a>
+  </nav>
+
+  <main>
+    <section class="about" id="about">
+      <div class="wrap grid">
+        <div class="avatar rv rise" aria-hidden="true"><img class="photo" alt="LouKung" src="images/Photo.png"></div>
+        <div>
+          <p class="kicker rv fly" style="--d:.2s">ABOUT</p>
+          <h2 class="rv fly" style="--d:.4s">Lou Kung</h2>
+          <p class="rv fly" style="--d:.6s; color: #cccccc;">
+            資歷 - 10年以上UIUX設計經驗 / 5年以上團隊管理經驗</br>
+            學歷 - 臺北科技大學_互動設計研究所 / 實踐大學_資管系暨數位媒體設計</br>
+            專長 - 產品介面設計、使用者體驗規劃、設計系統建置、網站設計開發及團隊管理</br></br>
+            
+            擁有豐富的設計經驗與專案成果；熟悉從需求分析、資訊架構、操作流程、介面設計到互動原型、設計系統建置及前端技術整合的完整產品設計流程。
+            擅於獨立作業及跨領域團隊合作，了解趨勢發展善用AI工具提升效率並成功將設計方案有效落實。</br>
+          </p>
+          <div class="chips rv fly" style="--d:.8s">
+            <span>豐富的經驗與專案成果</span><span>介面/操作/網頁設計</span><span>善用AI工具解決問題</span>
+          </div></br></br>
+          <p class="rv fly" style="--d:1.3s; color:#999999 ;">
+            Experience - 10+ years in UIUX Design / 5+ years in Team Management</br>
+            Education  - M.S. in IxD, NTUT / B.S. in IM & DMD, USC</br>
+            Specialties - UIUX Design / Web Design / Team Management</br></br>
+
+            Experienced UI/UX designer specializing in end-to-end product design, including UX strategy, UI design, interactive prototyping, and design systems. 
+            Strong in cross-functional collaboration, project execution, and leveraging AI tools to deliver effective, user-centered solutions aligned with business goals.
+          </p>
+          <div class="chips2 rv fly" style="--d:1.5s">
+            <span>Experience & Projects</span><span>UI/UX/Web Design</span><span>Leveraging AI Tools</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="service" id="service">
+      <div class="wrap">
+        <p class="kicker rv fade">PROFESSIONAL</p>
+        <h2 class="rv fade" style="--d:.15s">專業項目</h2>
+        <!--div class="sh rv"><h2>專業技能</h2><small>Professional</small></div-->
+        <ul class="pro">
+          <li class="rv"><svg viewBox="0 0 120 120" aria-hidden="true">
+              <defs>
+                <linearGradient id="proGradient" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="120">
+                  <stop offset="0%" stop-color="#00E5FF" />
+                  <!--stop offset="50%" stop-color="#b2c900"/-->
+                  <stop offset="100%" stop-color="#A855F7" />
+                </linearGradient>
+              </defs>
+              <path d="M18 28h56a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H40L26 78V64h-8a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4z" />
+              <path d="M28 42h24M28 52h16" />
+              <path d="M86 42h14a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4h-2v12L84 78H62" />
+            </svg><b>需求訪談</b><span>Requirement Gathering</span></li>
+          <li class="rv" style="--d:.12s"><svg viewBox="0 0 120 120" aria-hidden="true">
+              <rect x="44" y="14" width="32" height="22" rx="5" />
+              <rect x="12" y="66" width="36" height="22" rx="5" />
+              <rect x="72" y="66" width="36" height="22" rx="5" />
+              <path d="M60 36v8M30 66v-8l30-14 30 14v8M30 88v10M90 88v10" />
+            </svg><b>流程規劃</b><span>Operation Flowchart</span></li>
+          <li class="rv" style="--d:.24s"><svg viewBox="0 0 120 120" aria-hidden="true">
+              <rect x="12" y="18" width="96" height="64" rx="6" />
+              <rect x="22" y="27" width="76" height="14" rx="3" />
+              <rect x="22" y="48" width="28" height="24" rx="3" />
+              <rect x="56" y="48" width="42" height="9" rx="3" />
+              <rect x="56" y="63" width="26" height="9" rx="3" />
+              <path d="M60 82v14M42 98h36" />
+            </svg><b>介面設計</b><span>UIUX Design</span></li>
+          <li class="rv" style="--d:.36s"><svg viewBox="0 0 120 120" aria-hidden="true">
+              <rect x="12" y="24" width="52" height="28" rx="12" />
+              <path d="M31 38h12" />
+              <rect x="12" y="64" width="48" height="22" rx="11" />
+              <circle cx="46" cy="75" r="6" />
+              <path d="M78 28l14 36-10-4-8 10z" />
+              <circle cx="98" cy="72" r="13" />
+            </svg><b>互動設計</b><span>Interactive Design</span></li>
+          <li class="rv" style="--d:.48s"><svg viewBox="0 0 120 120" aria-hidden="true">
+              <rect x="32" y="10" width="52" height="100" rx="10" />
+              <rect x="42" y="28" width="32" height="9" rx="3" />
+              <rect x="42" y="43" width="32" height="9" rx="3" />
+              <rect x="42" y="58" width="16" height="9" rx="3" />
+              <circle cx="58" cy="98" r="3" />
+              <path d="M92 48l10 8-10 8" />
+            </svg><b>雛形製作</b><span>Prototype Demo</span></li>
+        </ul>
+
+      </div>
+    </section>
+
+    <section class="skill" id="skill">
+      <div class="wrap">
+        <!--div class="sh rv"><h2>擅用工具</h2><small>Skills 20+</small></div-->
+        <!-- 這些色塊是占位用,請替換成你自己的工具圖示:<div class="tile"><img src="images/tool_figma.png" alt=""></div> -->
+        <ul class="tl">
+          <li class="rv" style="--d:.12s">
+            <div class="tile" style="background:#FFFFFF"><img src="images/Skill_icon_Claude 1.png"></div>
+            <span>Claude</span>
+          </li>
+          <li class="rv" style="--d:.24s">
+            <div class="tile" style="background:#FFFFFF"><img src="images/Skill_icon_ChatGPT 1.png"></div>
+            <span>ChatGPT</span>
+          </li>
+          <li class="rv">
+            <div class="tile" style="background:#FFFFFF"><img src="images/Skill_icon_Figma 1.png"></div>
+            <span>Figma</span>
+          </li>
+          <li class="rv" style="--d:.36s">
+            <div class="tile" style="background:#FFFFFF;color:#31a8ff"><img src="images/Skill_icon_PS 1.png"></div>
+            <span>Photoshop</span>
+          </li>
+          <li class="rv" style="--d:.48s">
+            <div class="tile" style="background:#FFFFFF;color:#ff9a00"><img src="images/Skill_icon_AI 1.png"></div>
+            <span>Illustrator</span>
+          </li>
+          <li class="rv" style="--d:.6s">
+            <div class="tile" style="background:#FFFFFF"><img src="images/Skill_icon_WebHTML 1.png"></div>
+            <span>HTML</span>
+          </li>
+          <li class="rv" style="--d:.72s">
+            <div class="tile" style="background:#FFFFFF"><img src="images/Skill_icon_WebCSS 1.png"></div>
+            <span>CSS</span>
+          </li>
+          <li class="rv" style="--d:.84s">
+            <div class="tile" style="background:#FFFFFF"><img src="images/Skill_icon_Github 1.png"></div>
+            <span>GitHub</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="works" id="works">
+      <div class="wrap">
+        <p class="kicker rv fade">SELECTED WORKS</p>
+        <h2 class="rv fade" style="--d:.15s">精選作品</h2>
+        <div class="tabs" id="tabs">
+          <button class="on rv fly" style="--d:.35s" data-f="all">ALL</button><button class="rv fly" style="--d:.65s"
+            data-f="app">APP</button><button class="rv fly" style="--d:.5s" data-f="web">WEB</button><button
+            class="rv fly" style="--d:.8s" data-f="visual">VISAUL</button>
+        </div>
+        <div class="stage rv">
+          <div class="halo" aria-hidden="true"><img src="images/light_circle.png" alt=""></div><!--下方光圈-->
+          
+          <div class="cards" id="ring">
+            <a class="card rv" data-c="app">
+              <div class="thumb"><!--b>Click to Detail</b--><img src="images/work/APP_Smart_E2W_User.jpg"></div>
+              <h3>智慧電動機車充電服務APP</h3><small>Smart E2W User APP</small>
+              <!-- 彈窗內容:可放多張圖片與文字,圖片路徑請換成你的作品圖 -->
+              <!--div class="detail">
+                <div class="pop-meta"><span>APP UI/UX Design</span><span>2024</span></div>
+                <img src="images/work/APP_Smart_E2W_User.jpg" alt="" loading="lazy">
+                <h4>專案簡介</h4>
+                <p>這裡放專案背景、目標,以及你在專案中負責的角色與範圍。</p>
+                <img src="images/work/APP_Smart_E2W_User.jpg" alt="" loading="lazy">
+                <h4>設計重點</h4>
+                <p>這裡放設計過程、遇到的問題與解決方式,可以搭配多張畫面截圖。</p>
+                <img src="images/work/APP_Smart_E2W_User.jpg" alt="" loading="lazy">
+                <h4>成果</h4>
+                <p>這裡放上線成果、數據或使用者回饋。</p>
+              </div-->
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_EVGA_BIOS.jpg"></div>
+              <h3>BIOS介面設計</h3><small>BIOS Interface Design</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_Smart_E2W_Operator.jpg"></div>
+              <h3>充電樁設定安裝APP</h3><small>Smart E2W Operator APP</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_EVGA_Kingpin_APP.jpg"></div>
+              <h3>KINGPIN顯示卡超頻軟體</h3><small>KINGPIN Graphics Card Software</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_LITEON_E_ON.jpg"></div>
+              <h3>微電網系統</h3><small>Microgrid System</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_Leotek_Dispatch.jpg"></div>
+              <h3>路燈派工維修APP</h3><small>Street Lamp Repair Dispatch System</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_Smart_E2W_CSMS.jpg"></div>
+              <h3>電動車充電站管理系統</h3><small>Smart E2W CSMS</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_LITEON_EV_Charger.jpg"></div>
+              <h3>充電樁使用介面</h3><small>EV Charger Interface</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_TWHG_Safety.jpg"></div>
+              <h3>安心找屋活動網頁</h3><small>Search House Event Web Page</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_LITEON_EV_Charger_APP.jpg"></div>
+              <h3>家用充電樁操作APP</h3><small>EV Charger APP</small>
+            </a>
+            <a class="card rv" data-c="visual">
+              <div class="thumb"><img src="images/work/Graphic_TWHG_Safety.gif"></div>
+              <h3>視覺動態設計</h3><small>Visual Animation Design</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_LITEON_Smart_Eye.jpg"></div>
+              <h3>智慧門鈴APP</h3><small>Smart Doorbell APP</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_EVGA_LED_Sync.jpg"></div>
+              <h3>電競周邊產品LED設定軟體</h3><small>Gaming Peripherals LED SYNC</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_Leotek_System.jpg"></div>
+              <h3>路燈管理系統</h3><small>Street Lamp Management System</small>
+            </a>
+            <a class="card rv" data-c="visual">
+              <div class="thumb"><img src="images/work/Graphic_EVGA_Poster_2.jpg"></div>
+              <h3>電腦手繪海報設計</h3><small>Hand-Drawn Digital Artwork</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_Leotek_Repair.jpg"></div>
+              <h3>路燈維修系統</h3><small>Street Lamp Repair System</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_SKYLA_Report_APP.jpg"></div>
+              <h3>寵物醫療儀器監控APP</h3><small>Pet Health Analyzer Monitoring APP</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_EVGA_DG_Tuner.jpg"></div>
+              <h3>電競機殼軟體</h3><small>Gaming Case Software</small>
+            </a>
+            <a class="card rv" data-c="visual">
+              <div class="thumb"><img src="images/work/Graphic_SKYLA_Report.jpg"></div>
+              <h3>寵物健康報告</h3><small>Pet Health Report</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_EVGA_New_Web_Plan.jpg"></div>
+              <h3>官網大改版計劃</h3><small>Complete Website Redesign</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_SKYLA_Data.jpg"></div>
+              <h3>寵物醫療分析儀器安裝設定軟體</h3><small>Pet Health Analyzer Setup Software</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_LITEON_Go_Plogging.jpg"></div>
+              <h3>Go Plogging - 環保淨灘APP</h3><small>Go Plogging - Environmental Protection APP</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_TenYen.jpg"></div>
+              <h3>官方網站設計</h3><small>Official Website Design</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_TWHG_Woman.jpg"></div>
+              <h3>官網改版設計</h3><small>Complete Website Redesign</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_EVGA_VIP_APP.jpg"></div>
+              <h3>VIP專屬會員APP</h3><small>VIP Member APP</small>
+            </a>
+            <a class="card rv" data-c="visual">
+              <div class="thumb"><img src="images/work/Graphic_EVGA_Poster_1.jpg"></div>
+              <h3>電腦手繪海報設計</h3><small>Hand-Drawn Digital Artwork</small>
+            </a>
+            <a class="card rv" data-c="visual">
+              <div class="thumb"><img src="images/work/Graphic_Background.gif"></div>
+              <h3>視覺動態設計</h3><small>Visual Animation Design</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_EVGA_CLC.jpg"></div>
+              <h3>顯卡水冷軟體</h3><small>CLC Software</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_A+_Health.jpg"></div>
+              <h3>健康存摺APP</h3><small>Health Passbook APP</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_EVGA_PX1.jpg"></div>
+              <h3>顯示卡軟體</h3><small>Graphics Card Software</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_A+_Wearing.jpg"></div>
+              <h3>健康手環監控APP</h3><small>Health Band Monitoring APP</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_EVGA_Unleash_RGB.jpg"></div>
+              <h3>電競鍵盤&滑鼠軟體</h3><small>Gaming Keyboard & Mouse Software</small>
+            </a>
+            <a class="card rv" data-c="visual">
+              <div class="thumb"><img src="images/work/Graphic_Mascot_Fenix.gif"></div>
+              <h3>動態EDM設計</h3><small>Animation EDM Design</small>
+            </a>
+            <a class="card rv" data-c="visual">
+              <div class="thumb"><img src="images/work/Graphic_TenYen.jpg"></div>
+              <h3>企業識別視覺設計</h3><small>CI Visual Design</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_TWHG_Mobile.jpg"></div>
+              <h3>手機版網站概念設計</h3><small>Mobile Website Concept</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_SOHO_IsHome.jpg"></div>
+              <h3>智慧門鈴監控介面＆APP</h3><small>Smart Doorbell Monitor Interface & APP</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_EVGA_NU_Audio_APP.jpg"></div>
+              <h3>筆電音效卡軟體</h3><small>Laptop Audio Card Software</small>
+            </a>
+            <a class="card rv" data-c="visual">
+              <div class="thumb"><img src="images/work/Graphic_Mascot_Poster.jpg"></div>
+              <h3>海報設計</h3><small>Poster Design</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_TWHG_500.jpg"></div>
+              <h3>慶祝活動網頁</h3><small>Celebrate Event Page</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_A+_Monitor.jpg"></div>
+              <h3>糖尿病照護APP</h3><small>Diabetes Care APP</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_LLT_Gohiking.jpg"></div>
+              <h3>官方網站設計</h3><small>Official Website Design</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_EVGA_NU_Audio.jpg"></div>
+              <h3>音效卡軟體</h3><small>Audio Card Software</small>
+            </a>
+            <a class="card rv" data-c="app">
+              <div class="thumb"><img src="images/work/APP_SOHO_SCOUTY.jpg"></div>
+              <h3>智慧監控APP</h3><small>Smart Monitoring APP</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_LLT_Official_Web.jpg"></div>
+              <h3>官方網站設計</h3><small>Official Website Design</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_VGC.jpg"></div>
+              <h3>智慧廣告投放系統</h3><small>Smart AD Delivery System</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_TWHG_60.jpg"></div>
+              <h3>60秒氛圍找屋活動網頁</h3><small>Search House Event Web Page</small>
+            </a>
+            <a class="card rv" data-c="web">
+              <div class="thumb"><img src="images/work/Web_Mascot.jpg"></div>
+              <h3>官方網站設計</h3><small>Official Website Design</small>
+            </a>
+            
+            
+            <!--a class="card rv" href="#" data-c="app" style="--d:.1s"><div class="thumb" style="--a:#ff5fa2;--b:#ff9a5f"><b>Project<br>02</b></div><h3>作品名稱 B</h3><small>APP 介面設計</small></a>
+        <a class="card rv" href="#" data-c="graphic" style="--d:.2s"><div class="thumb" style="--a:#2ec5d3;--b:#2f6fd6"><b>Project<br>03</b></div><h3>作品名稱 C</h3><small>品牌識別</small></a>
+        <a class="card rv" href="#" data-c="web"><div class="thumb" style="--a:#3d8f6a;--b:#b4d65b"><b>Project<br>04</b></div><h3>作品名稱 D</h3><small>活動網頁</small></a>
+        <a class="card rv" href="#" data-c="graphic" style="--d:.1s"><div class="thumb" style="--a:#d6a53d;--b:#d65b5b"><b>Project<br>05</b></div><h3>作品名稱 E</h3><small>海報與視覺設計</small></a>
+        <a class="card rv" href="#" data-c="app" style="--d:.2s"><div class="thumb" style="--a:#444a6b;--b:#14161f"><b>Project<br>06</b></div><h3>作品名稱 F</h3><small>APP 互動設計</small></a-->
+          </div>
+
+          <div class="ctrl"><button id="prev" aria-label="上一個"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M15 5l-7 7 7 7" />
+              </svg></button><span id="count"></span><button id="next" aria-label="下一個"><svg viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M9 5l7 7-7 7" />
+              </svg></button>
+            </div>
+            
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <p class="kicker rv fade">CONTACT ME</p>
+        <h2 class="rv fade" style="--d:.15s">與我聯繫</h2>
+        <p class="rv fly" style="--d:.6s; color: #cccccc;">
+            <a href="mailto:loukungs@google.com">loukungs@gmail.com</a>
+          </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Lou Kung. All rights reserved.</footer>
+  <a class="totop" id="totop" href="#home" aria-label="回到頂端">↑</a>
+
+  <div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="popTitle" aria-hidden="true">
+    <div class="pop-bg" data-close></div>
+    <div class="pop-box" tabindex="-1">
+      <div class="pop-head">
+        <h3 id="popTitle"></h3>
+        <button class="pop-x" id="popX" type="button" aria-label="關閉視窗"><svg viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l14 14M19 5L5 19" />
+          </svg></button>
+      </div>
+      <div class="pop-body" id="popBody"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  
+</body>
+
+</html>
