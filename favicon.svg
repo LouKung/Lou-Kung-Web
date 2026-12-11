@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>RealFaviconGenerator</dc:creator><dc:source>https://realfavicongenerator.net</dc:source></rdf:Description></rdf:RDF></metadata><g clip-path="url(#clip0_33_2)">
+<circle cx="256" cy="256" r="251" fill="url(#paint0_linear_33_2)" stroke-width="10" stroke="white"></circle>
+<path d="M107.492 201.461C106.008 226.69 106.157 280.487 118.623 293.843C134.205 310.539 158.692 313.878 194.31 313.878C229.927 313.878 247.736 316.104 266.657 297.183C281.795 282.045 282.611 227.061 281.127 201.461" stroke-width="20" stroke-linecap="round" stroke="white"></path>
+<path d="M292.73 70.1217C331.687 70.1217 391.791 84.5913 391.791 136.904C391.791 189.217 360.626 215.93 340.591 256C320.557 296.07 307.2 365.078 360.626 431.861" stroke-width="20" stroke-linecap="round" stroke="white"></path>
+<path d="M214.344 174.748C229.556 172.151 259.979 158.497 259.979 124.661C259.979 82.3652 223.249 71.2348 193.197 71.2348C163.144 71.2348 125.301 91.2696 125.301 120.209C125.301 149.148 138.817 156.939 154.24 165.843C169.663 174.748 187.631 183.652 193.197 197.009C198.762 210.365 205.44 371.757 160.918 432.974" stroke-width="20" stroke-linecap="round" stroke="white"></path>
+</g><defs>
+<linearGradient id="paint0_linear_33_2" x1="256" y1="0" x2="256" y2="512" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4C4C4C"></stop>
+<stop offset="1"></stop>
+</linearGradient>
+<clipPath id="clip0_33_2">
+<rect width="512" height="512" fill="white"></rect>
+</clipPath>
+</defs><style>@media (prefers-color-scheme: light) { :root { filter: none; } }
+@media (prefers-color-scheme: dark) { :root { filter: none; } }
+</style></svg>
